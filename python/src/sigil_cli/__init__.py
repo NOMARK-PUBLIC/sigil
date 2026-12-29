@@ -9,6 +9,6 @@ The version below MUST track ``cli/Cargo.toml`` — it selects which release
 tag is downloaded.
 """
 
-__version__ = "1.3.7"
+__version__ = "1.3.8"
 
 __all__ = ["__version__"]
