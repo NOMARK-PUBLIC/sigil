@@ -5,7 +5,7 @@
   "license": "Apache-2.0",
   "type": "module",
   "bin": {
-    "sigil": "./bin/sigil-wrapper.js"
+    "sigil": "bin/sigil-wrapper.js"
   },
   "scripts": {
     "postinstall": "node scripts/install-binary.js",
@@ -13,7 +13,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/NOMARK-PUBLIC/sigil.git"
+    "url": "git+https://github.com/NOMARK-PUBLIC/sigil.git"
   },
   "bugs": {
     "url": "https://github.com/NOMARK-PUBLIC/sigil/issues"
