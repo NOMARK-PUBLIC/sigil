@@ -45,7 +45,7 @@ cd sigil
 brew install nomark-public/tap/sigil
 
 # npm (macOS/Linux)
-npm install -g @nomarj/sigil
+npm install -g @nomark-ai/sigil
 
 # Cargo (Rust)
 cargo install sigil-cli
