@@ -146,7 +146,7 @@ install_from_release() {
 install_via_homebrew() {
   if command -v brew >/dev/null 2>&1; then
     info "Attempting install via Homebrew..."
-    if brew install nomarj/tap/sigil 2>/dev/null; then
+    if brew install nomark-public/tap/sigil 2>/dev/null; then
       local version
       version="$(sigil --version 2>/dev/null | head -1 || echo "unknown")"
       echo "$version"
@@ -201,7 +201,7 @@ main() {
   elif version="$(install_via_cargo 2>/dev/null)"; then
     method="cargo"
   else
-    die "Could not install Sigil. Install manually: brew install nomarj/tap/sigil, npm install -g @nomarj/sigil, or cargo install sigil-cli"
+    die "Could not install Sigil. Install manually: brew install nomark-public/tap/sigil, npm install -g @nomarj/sigil, or cargo install sigil-cli"
   fi
 
   # Check PATH

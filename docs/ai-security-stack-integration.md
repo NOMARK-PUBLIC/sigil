@@ -114,7 +114,7 @@ No single tool catches everything. Using all three provides:
 
 ```bash
 # 1. Install Sigil
-brew install nomarj/tap/sigil
+brew install nomark-public/tap/sigil
 
 # 2. Install Sigil plugin for Claude Code
 claude plugin marketplace add https://github.com/NOMARK-PUBLIC/sigil.git
@@ -336,7 +336,7 @@ graph TD
 
 ```bash
 # 1. Install Sigil
-brew install nomarj/tap/sigil
+brew install nomark-public/tap/sigil
 
 # 2. Enable auto-scanning
 echo 'alias npm="sigil npm"' >> ~/.zshrc
@@ -532,7 +532,7 @@ If tools disagree:
 
 ```bash
 # 1. Install Sigil (5 minutes)
-brew install nomarj/tap/sigil
+brew install nomark-public/tap/sigil
 claude plugin install sigil-security@sigil-marketplace
 
 # 2. Join deep scanner waitlists (1 minute each)

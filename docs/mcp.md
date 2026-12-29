@@ -24,7 +24,7 @@ curl -fsSLO https://raw.githubusercontent.com/NOMARK-PUBLIC/sigil/main/install.s
 sh install.sh
 
 # Option 2: Homebrew
-brew install nomarj/tap/sigil
+brew install nomark-public/tap/sigil
 
 # Option 3: Build from source (Rust)
 cargo install sigil-cli

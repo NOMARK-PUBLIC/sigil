@@ -42,7 +42,7 @@ cd sigil
 
 ```bash
 # Homebrew (macOS/Linux)
-brew install nomarj/tap/sigil
+brew install nomark-public/tap/sigil
 
 # npm (macOS/Linux)
 npm install -g @nomarj/sigil
@@ -475,7 +475,7 @@ Comprehensive documentation is available in the [`docs/`](docs/) directory:
 
 ## Roadmap
 
-See [ROADMAP.md](ROADMAP.md) for the full roadmap.
+See ROADMAP.md for the full roadmap.
 
 **Today:** Quarantine-first scanning for pip, npm, and git repos. Eight-phase behavioral detection. Custom scan rules in YAML or JSON. Dependency advisory lookups for `requirements.txt`, `package-lock.json`, `Cargo.lock` and `go.mod`. Cloud threat intelligence with community reporting and signature sync. Dashboard with scan history, team management, and policy controls. Rust CLI binary, VS Code / Cursor / Windsurf extension (`.vsix`), JetBrains plugin, MCP server for AI agents, and GitHub Actions integration.
 

@@ -929,7 +929,7 @@ High.
   `--fail-on-verdict`, `--fail-on-incomplete`; Markdown and JUnit reports;
   `sigil rules`, `sigil baseline`, `sigil config --policy / --validate`; a
   GitHub Action with a verdict-based gate, a GitLab template, a pre-commit
-  hook and a Dockerfile. See [docs/enterprise.md](docs/enterprise.md).
+  hook and a Dockerfile. See docs/enterprise.md.
 - **Speed.** Rules gate on a word-boundary-free, larger-cache form of their
   pattern: a 3 MB minified bundle that exhausted its 30 s scan budget now scans
   completely in 1.9 s. Median scan time per skill: 1.48 s (SkillSpector,
@@ -1430,7 +1430,7 @@ pass.
   for `INSTALL-003`, `INSTALL-004` or `CODE-014` no longer applies to findings
   that moved to `INSTALL-009..012` or `CODE-016`, and their fingerprints change
   with the rule id, so baseline entries for them go stale: regenerate the
-  baseline. See [enterprise.md](docs/enterprise.md#rule-ids-that-changed-lifecycle-classification).
+  baseline. See enterprise.md.
 
 ### 🔎 Adversarial verification of the #172 second-review fixes
 
@@ -1534,7 +1534,7 @@ and the unseen 146 fall 80 → 70 blocked and 135 → 115 warned.
   address it like any other rule. Severity, phase and remediation come from
   the rule's `meta:` (default medium, `code_patterns`, a generic remediation
   naming the rule file). Details and the exact subset:
-  [docs/enterprise.md#yara-rules](docs/enterprise.md#yara-rules).
+  docs/enterprise.md#yara-rules.
 - **Native, not libyara.** A parser and evaluator for the string-matching core
   of YARA — text strings with `nocase`/`wide`/`ascii`/`fullword`/`private`,
   hex strings with wildcards, nibbles, jumps and alternatives, regular
@@ -1617,7 +1617,7 @@ and the unseen 146 fall 80 → 70 blocked and 135 → 115 warned.
   `yr`, else `yara`, and with neither usable refuses those files (exit 2) as
   before; `best-effort` loads them unevaluated instead; `builtin` refuses them; `yara-x`/`yara` send every
   file to that engine and fail the load if it is missing. See
-  [docs/enterprise.md#full-yara-external-engines](docs/enterprise.md#full-yara-external-engines).
+  docs/enterprise.md#full-yara-external-engines.
 - **Fails closed by default.** Under the default `auto`, a rule file that
   uses a module (or anything else outside the built-in subset) on a machine
   with no usable engine is refused and the scan exits 2, as before external

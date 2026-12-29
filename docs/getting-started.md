@@ -23,7 +23,7 @@ Detects your platform (Linux or macOS, x64 or arm64), downloads the pre-built bi
 ### Option 2: Homebrew
 
 ```bash
-brew install nomarj/tap/sigil
+brew install nomark-public/tap/sigil
 ```
 
 ### Option 3: npm global package

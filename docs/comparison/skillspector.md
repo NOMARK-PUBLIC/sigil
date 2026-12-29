@@ -268,7 +268,7 @@ those rule files (exit 2; `--yara-engine best-effort` reports them as not
 evaluated instead, `PROV-INCOMPLETE-001`) rather than shipping a copy. Checked end
 to end with YARA-X 1.20.0 and YARA 4.5.0 on rules using the `pe`, `elf`,
 `hash` and `math` modules
-([method and results](../enterprise.md#full-yara-external-engines)); Sigil
+(method and results); Sigil
 ships no rules of its own for these engines, and organisations load their
 existing rule sets through `--rules` or `rule_packs`.
 

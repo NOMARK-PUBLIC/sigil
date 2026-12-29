@@ -18,7 +18,7 @@ Downloads the prebuilt release binary for your platform; see the [Getting Starte
 ### Homebrew (macOS/Linux)
 
 ```bash
-brew tap nomarj/tap
+brew tap nomark-public/tap
 brew install sigil
 ```
 
@@ -63,7 +63,7 @@ against the release's `SHA256SUMS.txt`, caches it under
 **Homebrew:**
 
 ```bash
-brew tap nomarj/tap
+brew tap nomark-public/tap
 brew install sigil
 ```
 
@@ -98,7 +98,7 @@ sudo mv sigil /usr/local/bin/
 **Homebrew on Linux:**
 
 ```bash
-brew tap nomarj/tap
+brew tap nomark-public/tap
 brew install sigil
 ```
 
@@ -427,7 +427,7 @@ sh install.sh
 
 ```bash
 brew uninstall sigil
-brew untap nomarj/tap
+brew untap nomark-public/tap
 ```
 
 ### npm

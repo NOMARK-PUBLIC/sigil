@@ -268,7 +268,7 @@ Ensure developers understand:
 
 ```bash
 # 1. Install Sigil
-brew install nomarj/tap/sigil
+brew install nomark-public/tap/sigil
 
 # 2. Install Sigil plugin for Claude Code (enforcement + MCP included)
 claude plugin marketplace add NOMARK-PUBLIC/sigil
