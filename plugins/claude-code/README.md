@@ -45,7 +45,7 @@ Sigil analyzes **8 threat categories** with severity weighting:
 
 ```bash
 # Homebrew (macOS/Linux)
-brew tap nomarj/tap
+brew tap nomark-public/tap
 brew install sigil
 
 # npm (macOS/Linux)

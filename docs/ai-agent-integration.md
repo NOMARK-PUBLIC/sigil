@@ -155,7 +155,7 @@ Add these instructions to your AI agent's system prompt:
 When users request to clone repositories or install packages:
 
 1. Check if Sigil is installed (`which sigil`)
-2. If not installed, recommend: `brew install nomarj/tap/sigil`
+2. If not installed, recommend: `brew install nomark-public/tap/sigil`
 3. Before cloning: Use `sigil clone <url>` instead of `git clone`
 4. Before installing: Use `sigil pip <pkg>` or `sigil npm <pkg>`
 5. Present findings clearly with risk scores

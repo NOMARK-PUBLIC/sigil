@@ -75,7 +75,7 @@ Error: No available formula with the name "sigil"
 **Fix:** Tap the repository first:
 
 ```bash
-brew tap nomarj/tap
+brew tap nomark-public/tap
 brew install sigil
 ```
 

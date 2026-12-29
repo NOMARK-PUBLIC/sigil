@@ -31,7 +31,7 @@
 | [**CI/CD Integration**](./cicd.md) | GitHub Actions, GitLab CI, and pipeline setup |
 | [**IDE Plugins**](./ide-plugins.md) | VS Code, Cursor, Windsurf, JetBrains integrations |
 | [**MCP Server Integration**](./mcp.md) | Use Sigil as an MCP server for AI agents |
-| [**Deployment Guide**](./deployment.md) | Self-hosting the API and dashboard |
+| **Deployment Guide** | Self-hosting the API and dashboard |
 | [**Releasing**](./RELEASING.md) | Version bumps, tag formats, and which workflow publishes each channel |
 | [**Benchmarks**](./benchmarks.md) | How detection is measured, what is not measured, and the published history |
 

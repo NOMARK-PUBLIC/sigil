@@ -17,7 +17,7 @@ The values `sigil config` stores in `~/.sigil/config.json` are not read by any o
 What a *scan* enforces — the exit gate, disabled rules, ignored paths,
 baselines, custom rules — is set by the scan policy described next, which has
 its own precedence (organisation file, project file, flags) and lock rules.
-For rolling a policy out across a fleet, see [enterprise.md](enterprise.md).
+For rolling a policy out across a fleet, see enterprise.md.
 
 ---
 
@@ -76,7 +76,7 @@ allow_project_policy: true          # false = project files may only tighten
 | `rule_packs` | list of paths | adds custom rule packs (relative to the policy file) |
 | `trusted_domains` | list of host names | a Network/Exfil finding up to High whose URLs all point at these hosts (or their subdomains) moves to `policy.suppressed`; never Critical findings, credential-flow chains, data-egress rules (`SKILL-017`, `NET-011`, `NET-018`), reverse shells, decoded or truncated lines, or a line with a URL whose host cannot be read with certainty (userinfo `@`, percent encoding, templates, shell quoting) |
 | `baseline` | path | findings recorded in the baseline move to `policy.suppressed` |
-| `yara_engine` | `auto`/`best-effort`/`builtin`/`yara-x`/`yara` | what evaluates YARA rule files (same as `--yara-engine`); see [Full YARA: external engines](enterprise.md#full-yara-external-engines). Locked or in a tighten-only file, it cannot be changed at all |
+| `yara_engine` | `auto`/`best-effort`/`builtin`/`yara-x`/`yara` | what evaluates YARA rule files (same as `--yara-engine`); see Full YARA: external engines. Locked or in a tighten-only file, it cannot be changed at all |
 | `locked` | list of keys, or `all` | organisation only; see below |
 | `allow_project_policy` | bool | organisation only; `false` makes every project file tighten-only |
 | `llm_review` | bool | run the optional LLM review stage on `sigil scan` (as `--llm-review`); `true` takes effect from the organisation policy or a `--config` file, not a discovered `.sigil.yml`; see [llm-review.md](llm-review.md) |
@@ -149,8 +149,8 @@ a Critical pattern in a baseline, add a `sigil:ignore` marker for it.
 
 `--rules PATH` (repeatable, a file or a directory) and a policy's
 `rule_packs` add rule packs in JSON or YAML, and YARA rule files (`.yar`,
-`.yara`; see [YARA rules](enterprise.md#yara-rules), and
-[Full YARA: external engines](enterprise.md#full-yara-external-engines) for
+`.yara`; see YARA rules, and
+Full YARA: external engines for
 rules that use modules). Two JSON/YAML shapes are
 accepted: the full pack schema used by `cli/packs/core/v1/`, and a compact
 form:
