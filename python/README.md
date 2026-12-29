@@ -6,7 +6,7 @@ git repositories, MCP servers and agent skills.
 
 This package is a thin, dependency-free installer for the prebuilt Rust
 binary. It is the Python counterpart of the npm package
-[`@nomarj/sigil`](https://www.npmjs.com/package/@nomarj/sigil) and follows
+[`@nomark-ai/sigil`](https://www.npmjs.com/package/@nomark-ai/sigil) and follows
 the same mechanics.
 
 ```bash

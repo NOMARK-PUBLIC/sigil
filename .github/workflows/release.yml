@@ -181,7 +181,7 @@ jobs:
 
             **npm (macOS/Linux):**
             ```bash
-            npm install -g @nomarj/sigil
+            npm install -g @nomark-ai/sigil
             ```
 
             **Cargo (Rust):**

@@ -24,7 +24,7 @@ for the tag.
 | Channel | Artifact | Trigger | Workflow | Credential |
 |---|---|---|---|---|
 | GitHub Release + crates.io | `sigil-cli`, 5 platform binaries, `SHA256SUMS.txt` | push tag `vX.Y.Z` | `release.yml` | `CARGO_TOKEN` (crates.io only) |
-| npm wrapper | `@nomarj/sigil` | `workflow_dispatch` with `tag` (dispatched by `release.yml`) | `publish-npm.yml` | none — npm Trusted Publishing (OIDC) |
+| npm wrapper | `@nomark-ai/sigil` | `workflow_dispatch` with `tag` (dispatched by `release.yml`) | `publish-npm.yml` | none — npm Trusted Publishing (OIDC) |
 | PyPI wrapper | `sigilsec` | `workflow_dispatch` with `tag` | `publish-pypi.yml` | none — PyPI Trusted Publishing (OIDC) |
 | Homebrew | `nomark-public/tap` formula | release published, or `workflow_dispatch` | `update-homebrew.yml` | `HOMEBREW_TAP_TOKEN` |
 | Docker | `nomark/sigil`, `nomark/sigil-full` | push tag `vX.Y.Z` | `docker.yml` | Docker Hub creds |
@@ -78,7 +78,7 @@ The rest stand alone:
 - `plugins/vscode/package.json` (also set from the tag by the workflow)
 - JetBrains `pluginVersion` — from `plugins/jetbrains/gradle.properties` if that
   file exists, otherwise the `orElse(...)` default in `build.gradle.kts`
-- the root `package.json` (`@nomarj/sigil`) — `publish-npm.yml` overwrites this
+- the root `package.json` (`@nomark-ai/sigil`) — `publish-npm.yml` overwrites this
   with the tag version at publish time, so drift here is cosmetic
 
 Verify the lot with:
@@ -233,7 +233,7 @@ schema. Keep its two `version` fields in lockstep with the MCP server's
 
 `sigil-skill/` holds the agent skill: `skill.json` (the hub discovery manifest),
 `sigil-scan/SKILL.md` (front matter the agent reads), reference docs, scripts and
-fixtures. `skill.json` declares the install as npm `@nomarj/sigil`, so a CLI
+fixtures. `skill.json` declares the install as npm `@nomark-ai/sigil`, so a CLI
 release is enough to keep an installed skill current.
 
 This is the one channel with no automation, and it has open gaps a maintainer
@@ -281,7 +281,7 @@ trusted publisher.
 ### npm trusted publisher (already registered)
 
 npm allows one trusted publisher per package, which is why `publish-npm.yml` is
-the only workflow that runs `npm publish` for `@nomarj/sigil` and `release.yml`
+the only workflow that runs `npm publish` for `@nomark-ai/sigil` and `release.yml`
 dispatches it rather than publishing inline. The entry points at org `NOMARJ`,
 repo `sigil`, workflow `publish-npm.yml`.
 
@@ -305,7 +305,7 @@ python3 -m venv /tmp/sigil-verify && /tmp/sigil-verify/bin/pip install "sigilsec
 /tmp/sigil-verify/bin/sigil scan . --no-cache
 
 # npm wrapper
-npx --yes @nomarj/sigil@X.Y.Z --version
+npx --yes @nomark-ai/sigil@X.Y.Z --version
 
 # MCP server: it speaks stdio, so a clean startup is the check
 npx --yes @nomark-ai/sigil-mcp-server@X.Y.Z     # then Ctrl-C
@@ -332,7 +332,7 @@ Checklist:
 
 - [ ] Release has all five binaries plus `SHA256SUMS.txt`, and is not a draft
 - [ ] `pip install sigilsec==X.Y.Z` then `sigil --version` reports X.Y.Z
-- [ ] `npx @nomarj/sigil@X.Y.Z --version` reports X.Y.Z
+- [ ] `npx @nomark-ai/sigil@X.Y.Z --version` reports X.Y.Z
 - [ ] MCP server starts under `npx` and its tools appear in a client
 - [ ] Homebrew formula updated and installs
 - [ ] `make check-versions` still passes on `main`
