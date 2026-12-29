@@ -29,7 +29,7 @@ brew install nomark-public/tap/sigil
 ### Option 3: npm global package
 
 ```bash
-npm install -g @nomarj/sigil
+npm install -g @nomark-ai/sigil
 ```
 
 ### Option 4: Manual Install

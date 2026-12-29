@@ -43,7 +43,7 @@ function assetName() {
 
 async function download(url) {
   const response = await fetch(url, {
-    headers: { 'User-Agent': `@nomarj/sigil/${version}` },
+    headers: { 'User-Agent': `@nomark-ai/sigil/${version}` },
   });
   if (!response.ok) {
     fail(`could not download ${url} (${response.status})`);

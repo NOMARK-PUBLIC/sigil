@@ -25,7 +25,7 @@ brew install sigil
 ### npm (macOS/Linux)
 
 ```bash
-npm install -g @nomarj/sigil
+npm install -g @nomark-ai/sigil
 ```
 
 ### Cargo (Rust)
@@ -70,7 +70,7 @@ brew install sigil
 **npm:**
 
 ```bash
-npm install -g @nomarj/sigil
+npm install -g @nomark-ai/sigil
 ```
 
 **Manual download:**
@@ -105,7 +105,7 @@ brew install sigil
 **npm:**
 
 ```bash
-npm install -g @nomarj/sigil
+npm install -g @nomark-ai/sigil
 ```
 
 **APT (Debian/Ubuntu)** — _Coming soon_
@@ -395,7 +395,7 @@ brew upgrade sigil
 ### npm
 
 ```bash
-npm update -g @nomarj/sigil
+npm update -g @nomark-ai/sigil
 ```
 
 ### Cargo
@@ -433,7 +433,7 @@ brew untap nomark-public/tap
 ### npm
 
 ```bash
-npm uninstall -g @nomarj/sigil
+npm uninstall -g @nomark-ai/sigil
 ```
 
 ### Cargo
@@ -491,7 +491,7 @@ sudo chmod +x /usr/local/bin/sigil
 **npm:**
 
 ```bash
-sudo npm install -g @nomarj/sigil
+sudo npm install -g @nomark-ai/sigil
 ```
 
 ### Download fails / Binary unavailable

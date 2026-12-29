@@ -135,6 +135,7 @@ const AGENT_PACKAGES: &[&str] = &[
     "mcp",
     "prism-scanner",
     "@nomarj/sigil",
+    "@nomark-ai/sigil",
     "sigil-cli",
 ];
 

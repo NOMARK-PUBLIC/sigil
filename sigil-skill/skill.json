@@ -23,7 +23,7 @@
     {
       "id": "sigil",
       "kind": "npm",
-      "package": "@nomarj/sigil",
+      "package": "@nomark-ai/sigil",
       "bins": ["sigil"]
     }
   ],

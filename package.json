@@ -1,11 +1,11 @@
 {
-  "name": "@nomarj/sigil",
-  "version": "1.2.1",
+  "name": "@nomark-ai/sigil",
+  "version": "1.3.7",
   "description": "Automated security auditing for AI agent code - quarantine-first scanning for pip, npm, git repos, and MCP servers",
   "license": "Apache-2.0",
   "type": "module",
   "bin": {
-    "sigil": "./bin/sigil-wrapper.js"
+    "sigil": "bin/sigil-wrapper.js"
   },
   "scripts": {
     "postinstall": "node scripts/install-binary.js",
@@ -13,7 +13,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/NOMARK-PUBLIC/sigil.git"
+    "url": "git+https://github.com/NOMARK-PUBLIC/sigil.git"
   },
   "bugs": {
     "url": "https://github.com/NOMARK-PUBLIC/sigil/issues"

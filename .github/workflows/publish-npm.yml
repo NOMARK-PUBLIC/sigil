@@ -1,7 +1,7 @@
 name: Publish npm Package
 
-# Manually re-publish @nomarj/sigil for an existing release tag. Exists so a
-# failed npm step in release.yml (e.g. the v1.3.5 run, where the @nomarj npm
+# Manually re-publish @nomark-ai/sigil for an existing release tag. Exists so a
+# failed npm step in release.yml (e.g. the v1.3.5 run, where the @nomarj (the old) npm
 # scope did not exist yet) can be completed without re-running the release job
 # — that job cannot re-run cleanly once its immutable release is published.
 on:
@@ -15,7 +15,7 @@ env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
 # Publishes via npm Trusted Publishing (OIDC): no NPM_TOKEN secret at all.
-# npmjs.com > @nomarj/sigil > Settings > Trusted Publisher must point at
+# npmjs.com > @nomark-ai/sigil > Settings > Trusted Publisher must point at
 # THIS workflow file (org NOMARK-PUBLIC, repo sigil, workflow publish-npm.yml).
 # npm allows one trusted publisher per package, so this is the only
 # workflow that runs `npm publish` — release.yml dispatches it.
@@ -25,7 +25,7 @@ permissions:
 
 jobs:
   publish:
-    name: Publish @nomarj/sigil
+    name: Publish @nomark-ai/sigil
     environment: release
     runs-on: ubuntu-latest
     steps:
@@ -60,8 +60,8 @@ jobs:
         run: |
           set -euo pipefail
           VERSION="${TAG#v}"
-          if npm view "@nomarj/sigil@${VERSION}" version >/dev/null 2>&1; then
-            echo "@nomarj/sigil ${VERSION} is already on npm — nothing to do"
+          if npm view "@nomark-ai/sigil@${VERSION}" version >/dev/null 2>&1; then
+            echo "@nomark-ai/sigil ${VERSION} is already on npm — nothing to do"
             exit 0
           fi
           npm version "$VERSION" --no-git-tag-version --allow-same-version
