@@ -6,6 +6,10 @@ All notable changes to Sigil are documented here. This project uses [Semantic Ve
 
 ## [Unreleased]
 
+## [1.3.8] - 2026-12-29
+
+Releases are now published from `NOMARK-PUBLIC/sigil`, and the npm package is `@nomark-ai/sigil`.
+
 ### 🔒 Security
 
 - **`sigil pip` and `sigil npm` no longer let pip or npm run package code
